@@ -33,6 +33,7 @@ I turn business data into clear insights, reliable reporting, and practical deci
 
 ### Featured Portfolio Projects
 
+- [Claude-Assisted Asana Operations & Compliance Tracking](projects/claude-asana-operations-automation/README.md): Claude-assisted reconciliation of operational source reports and compliance emails with Asana client tasks, subtasks, ownership, due dates, status validation and exception handling. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/claude-asana-operations-automation)**
 - [SIP & Mutual Fund Analytics — Step-up Planning Model](projects/sip-mutual-fund-analytics/README.md): Python SIP projections, target-corpus planning, synthetic data, MySQL analysis, and unit tests. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/sip-mutual-fund-analytics)**
 - Sales Insights Dashboard — planned next.
 - Website Traffic & User Behaviour Analysis — planned next.
