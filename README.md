@@ -4,10 +4,11 @@
 
 I turn business data into clear insights, reliable reporting, and practical decisions. My work spans data analysis, KPI development, dashboarding, reporting automation, and translating business questions into measurable outcomes.
 
-- **Experience:** 6+ years across analytics and business-facing roles
+- **Experience:** 7+ years across analytics, financial services and business-facing roles
 - **Education:** MBA — Data Science & Business Intelligence
 - **Based in:** Jaipur, India
-- **Focus:** Data analytics, BI reporting, business performance, and process automation
+- **Current role:** Para Planner at MoneyCount, working across financial operations and Claude-assisted workflow automation
+- **Focus:** Data analytics, BI reporting, business performance, AI-assisted operations and process automation
 
 ---
 
