@@ -33,6 +33,7 @@ I turn business data into clear insights, reliable reporting, and practical deci
 
 ### Featured Portfolio Projects
 
+- [Claude-Assisted Goal-Based SIP Step-Up Calculator](projects/claude-assisted-goal-based-sip-calculator/README.md): Goal planning with SIP step-ups, inflation, lump-sum inputs, projected shortfall analysis and branded client reporting. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/claude-assisted-goal-based-sip-calculator)**
 - [Multilingual Social Media Sentiment Analysis](projects/multilingual-social-sentiment-analysis/README.md): NLP project direction for Hindi, English and Hinglish sentiment, slang/emojis, model evaluation and customer-experience insights. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/multilingual-social-sentiment-analysis)**
 - [AI-Assisted Investor Risk Profiler](projects/ai-assisted-investor-risk-profiler/README.md): Workflow design for questionnaire validation, transparent risk scoring, LLM-generated client summaries and HTML reporting. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/ai-assisted-investor-risk-profiler)**
 - [LLM Prompt Evaluation Framework](projects/llm-prompt-evaluation-framework/README.md): A repeatable rubric and test approach for accuracy, grounding, instruction adherence, consistency and safety. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/llm-prompt-evaluation-framework)**
