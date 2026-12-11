@@ -7,7 +7,6 @@ I turn business data into clear insights, reliable reporting, and practical deci
 - **Experience:** 7+ years across analytics, financial services and business-facing roles
 - **Education:** MBA — Data Science & Business Intelligence
 - **Based in:** Jaipur, India
-- **Current role:** Para Planner at MoneyCount, working across financial operations and Claude-assisted workflow automation
 - **Focus:** Data analytics, BI reporting, business performance, AI-assisted operations and process automation
 
 ---
@@ -34,18 +33,19 @@ I turn business data into clear insights, reliable reporting, and practical deci
 
 ### Featured Portfolio Projects
 
+- [Multilingual Social Media Sentiment Analysis](projects/multilingual-social-sentiment-analysis/README.md): NLP project direction for Hindi, English and Hinglish sentiment, slang/emojis, model evaluation and customer-experience insights. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/multilingual-social-sentiment-analysis)**
+- [AI-Assisted Investor Risk Profiler](projects/ai-assisted-investor-risk-profiler/README.md): Workflow design for questionnaire validation, transparent risk scoring, LLM-generated client summaries and HTML reporting. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/ai-assisted-investor-risk-profiler)**
+- [LLM Prompt Evaluation Framework](projects/llm-prompt-evaluation-framework/README.md): A repeatable rubric and test approach for accuracy, grounding, instruction adherence, consistency and safety. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/llm-prompt-evaluation-framework)**
 - [Claude-Assisted Asana Operations & Compliance Tracking](projects/claude-asana-operations-automation/README.md): Claude-assisted reconciliation of operational source reports and compliance emails with Asana client tasks, subtasks, ownership, due dates, status validation and exception handling. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/claude-asana-operations-automation)**
 - [SIP & Mutual Fund Analytics — Step-up Planning Model](projects/sip-mutual-fund-analytics/README.md): Python SIP projections, target-corpus planning, synthetic data, MySQL analysis, and unit tests. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/sip-mutual-fund-analytics)**
-- Sales Insights Dashboard — planned next.
-- Website Traffic & User Behaviour Analysis — planned next.
 
 Projects use public or synthetic data unless explicitly stated. Recreated portfolio results are kept separate from historical CV claims.
 
 ## Currently
 
-- Building a portfolio of practical SQL and Power BI projects.
+- Building a portfolio of practical analytics, NLP and LLM workflow case studies.
 - Exploring scalable analytics workflows and cloud data platforms.
-- Interested in Data Analyst, Business Analyst, and BI opportunities.
+- Interested in Data Analyst, Business Analyst, BI and AI-enabled analytics opportunities.
 
 ---
 
