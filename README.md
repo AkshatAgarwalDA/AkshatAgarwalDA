@@ -1,6 +1,8 @@
 <!-- Profile README for AkshatAgarwalDA -->
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/AkshatAgarwalDA/AkshatAgarwalDA.github.io/main/assets/akshat-professional.jpg" alt="Akshat Agarwal — professional portrait" width="190" />
+
 # Akshat Agarwal
 
 ### Lead AI Data Analyst · Business Intelligence · Financial & Customer Analytics
@@ -16,7 +18,6 @@
 </div>
 
 ---
-
 ## About
 
 I work across data analytics, business intelligence, financial services, and AI-assisted operations. I enjoy turning business questions into structured analysis, dependable reporting, and practical workflows that help teams make better decisions.
