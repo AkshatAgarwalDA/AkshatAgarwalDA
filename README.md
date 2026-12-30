@@ -1,57 +1,87 @@
+<!-- Profile README for AkshatAgarwalDA -->
+<div align="center">
+
 # Akshat Agarwal
 
-### Data Analyst | Business Intelligence | Business Analytics
+### Lead AI Data Analyst · Business Intelligence · Financial & Customer Analytics
 
-I turn business data into clear insights, reliable reporting, and practical decisions. My work spans data analysis, KPI development, dashboarding, reporting automation, and translating business questions into measurable outcomes.
+**Turning complex data into clear decisions, useful products, and smarter operations.**
 
-- **Experience:** 7+ years across analytics, financial services and business-facing roles
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akshatagarwalda.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshat-agarwal-59aba9227)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshatagarwal60.aa@gmail.com)
+
+📍 Jaipur, India · Open to suitable opportunities in Dubai, UAE
+
+</div>
+
+---
+
+## About
+
+I work across data analytics, business intelligence, financial services, and AI-assisted operations. I enjoy turning business questions into structured analysis, dependable reporting, and practical workflows that help teams make better decisions.
+
+- **Experience:** 7+ years across analytics, financial services, and business-facing roles
 - **Education:** MBA — Data Science & Business Intelligence
-- **Based in:** Jaipur, India
-- **Focus:** Data analytics, BI reporting, business performance, AI-assisted operations and process automation
+- **Core focus:** SQL and Python analytics, BI dashboards, reporting automation, financial and customer analytics
+- **Emerging focus:** LLM workflows, prompt evaluation, and responsible AI-assisted operations
 
----
+## Skills & tools
 
-## Core Skills
-
-| Area | Tools and technologies |
+| Area | Technologies and capabilities |
 |---|---|
-| Querying & data | SQL, MySQL, PostgreSQL, BigQuery, Python |
+| Data & querying | SQL, MySQL, PostgreSQL, BigQuery, Python |
 | BI & visualization | Power BI, Tableau, Looker, Looker Studio, Advanced Excel |
-| Data platforms | Snowflake, Databricks, AWS S3, Glue, Redshift, Athena |
-| Analytics delivery | KPI design, dashboard development, data quality, ETL, reporting automation |
-| Business analysis | Requirements analysis, operational reporting, customer and commercial insights |
+| Data platforms | Databricks, Snowflake, AWS S3, Glue, Redshift, Athena |
+| Analytics delivery | KPI design, dashboarding, data quality, ETL, reporting automation |
+| Business & finance | Financial analytics, customer analytics, forecasting, requirements analysis |
+| AI workflows | Claude-assisted workflows, prompt engineering, LLM evaluation, workflow automation |
 
-## Areas of Work
+## Featured projects
 
-- **Business intelligence:** Dashboards that make performance, trends, and exceptions easier to understand.
-- **Analytics workflows:** Query, transform, validate, and structure data for dependable reporting.
-- **Reporting automation:** Reduce repetitive manual work through SQL and Python-based workflows.
-- **Business analysis:** Connect stakeholder questions with useful metrics and actionable recommendations.
-- **Commercial analytics:** Support e-commerce, seller operations, marketing, and financial analysis with data.
+A selection of practical case studies and portfolio builds. Project pages explain the problem, approach, tools, and implementation details.
 
-## Portfolio Projects
+| Project | What it demonstrates |
+|---|---|
+| [Claude-Assisted Goal-Based SIP Step-Up Calculator](projects/claude-assisted-goal-based-sip-calculator/README.md) | Goal planning, SIP step-ups, inflation assumptions, projected shortfall analysis, and client-ready reporting |
+| [Multilingual Social Media Sentiment Analysis](projects/multilingual-social-sentiment-analysis/README.md) | Hindi, English, and Hinglish NLP; sentiment analysis; slang and emoji handling; model evaluation |
+| [AI-Assisted Investor Risk Profiler](projects/ai-assisted-investor-risk-profiler/README.md) | Questionnaire validation, transparent risk scoring, AI-generated summaries, and HTML reporting |
+| [LLM Prompt Evaluation Framework](projects/llm-prompt-evaluation-framework/README.md) | Structured evaluation of accuracy, grounding, instruction adherence, consistency, and safety |
+| [Claude-Assisted Asana Operations & Compliance Tracking](projects/claude-asana-operations-automation/README.md) | Operational reconciliation, task tracking, ownership, due dates, status checks, and exception handling |
+| [SIP & Mutual Fund Analytics](projects/sip-mutual-fund-analytics/README.md) | Python projections, synthetic datasets, MySQL analysis, and unit-tested calculations |
 
-### Featured Portfolio Projects
+<div align="center">
 
-- [Claude-Assisted Goal-Based SIP Step-Up Calculator](projects/claude-assisted-goal-based-sip-calculator/README.md): Goal planning with SIP step-ups, inflation, lump-sum inputs, projected shortfall analysis and branded client reporting. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/claude-assisted-goal-based-sip-calculator)**
-- [Multilingual Social Media Sentiment Analysis](projects/multilingual-social-sentiment-analysis/README.md): NLP project direction for Hindi, English and Hinglish sentiment, slang/emojis, model evaluation and customer-experience insights. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/multilingual-social-sentiment-analysis)**
-- [AI-Assisted Investor Risk Profiler](projects/ai-assisted-investor-risk-profiler/README.md): Workflow design for questionnaire validation, transparent risk scoring, LLM-generated client summaries and HTML reporting. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/ai-assisted-investor-risk-profiler)**
-- [LLM Prompt Evaluation Framework](projects/llm-prompt-evaluation-framework/README.md): A repeatable rubric and test approach for accuracy, grounding, instruction adherence, consistency and safety. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/llm-prompt-evaluation-framework)**
-- [Claude-Assisted Asana Operations & Compliance Tracking](projects/claude-asana-operations-automation/README.md): Claude-assisted reconciliation of operational source reports and compliance emails with Asana client tasks, subtasks, ownership, due dates, status validation and exception handling. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/claude-asana-operations-automation)**
-- [SIP & Mutual Fund Analytics — Step-up Planning Model](projects/sip-mutual-fund-analytics/README.md): Python SIP projections, target-corpus planning, synthetic data, MySQL analysis, and unit tests. **[Open project](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/tree/main/projects/sip-mutual-fund-analytics)**
+[![Explore all projects](https://img.shields.io/badge/Explore-All%20Projects-6D5DFB?style=for-the-badge)](https://github.com/AkshatAgarwalDA?tab=repositories)
+[![View portfolio](https://img.shields.io/badge/View-Portfolio-0F9D8A?style=for-the-badge)](https://akshatagarwalda.github.io/)
 
-Projects use public or synthetic data unless explicitly stated. Recreated portfolio results are kept separate from historical CV claims.
+</div>
 
-## Currently
+## How I approach analytics
 
-- Building a portfolio of practical analytics, NLP and LLM workflow case studies.
-- Exploring scalable analytics workflows and cloud data platforms.
-- Interested in Data Analyst, Business Analyst, BI and AI-enabled analytics opportunities.
+1. **Understand the business question** — clarify the decision, stakeholder needs, and success measures.
+2. **Prepare reliable data** — query, clean, validate, and document relevant datasets.
+3. **Analyze and communicate** — identify patterns, exceptions, drivers, and actionable insights.
+4. **Improve the workflow** — automate repeatable reporting and introduce AI assistance where it adds value, with appropriate review.
+
+## Currently exploring
+
+- Practical AI and LLM-enabled business workflows
+- Analytics engineering and cloud data platforms
+- Better ways to connect operational data with decision-ready dashboards
 
 ---
 
-## Connect
+## Let's connect
 
-- **GitHub:** [AkshatAgarwalDA](https://github.com/AkshatAgarwalDA)
+I'm interested in conversations around data analytics, business intelligence, financial analytics, AI-enabled operations, and relevant opportunities in Dubai and beyond.
 
-*Open to connecting with analytics professionals and collaborating on meaningful data projects.*
+- **Portfolio:** https://akshatagarwalda.github.io/
+- **LinkedIn:** https://linkedin.com/in/akshat-agarwal-59aba9227
+- **Email:** akshatagarwal60.aa@gmail.com
+
+<div align="center">
+
+*Thanks for visiting — feel free to explore the projects and connect.*
+
+</div>
