@@ -18,17 +18,18 @@
 </div>
 
 ---
-## About
 
-I work across data analytics, business intelligence, financial services, and AI-assisted operations. I enjoy turning business questions into structured analysis, dependable reporting, and practical workflows that help teams make better decisions.
+## Professional profile
 
-- **Experience:** 7+ years across analytics, financial services, and business-facing roles
-- **Education:** MBA — Data Science & Business Intelligence; B.Com.
-- **Professional certifications:** Dubai Prompt Engineering (DUB.AI, 2026); Business Analytics Specialization (University of Pennsylvania, 2023); Google Data Analytics Professional Certificate (Coursera, 2022); Data Analytics Professional Certificate (Institute of Financial Studies, Jaipur, 2020)
-- **Core focus:** SQL and Python analytics, BI dashboards, reporting automation, financial and customer analytics
-- **Emerging focus:** LLM workflows, prompt evaluation, and responsible AI-assisted operations
+I work across data analytics, business intelligence, financial services and AI-assisted operations. My focus is turning business questions into structured analysis, dependable reporting and practical workflows that help teams make better decisions.
 
-## Skills & tools
+- **Experience:** 7+ years across analytics, financial services and business-facing roles
+- **Core strengths:** SQL and Python analytics, BI dashboards, reporting automation, financial and customer analytics
+- **AI focus:** LLM workflows, prompt engineering, prompt evaluation and responsible AI-assisted operations
+- **Education:** MBA — Data Science & Business Intelligence; Bachelor of Commerce
+- **Certifications:** Dubai Prompt Engineering (DUB.AI, 2026); Business Analytics Specialization (University of Pennsylvania, 2023); Google Data Analytics Professional Certificate (Coursera, 2022); Data Analytics Professional Certificate (Institute of Financial Studies, Jaipur, 2020)
+
+## Skills & technology
 
 | Area | Technologies and capabilities |
 |---|---|
@@ -39,43 +40,34 @@ I work across data analytics, business intelligence, financial services, and AI-
 | Business & finance | Financial analytics, customer analytics, forecasting, requirements analysis |
 | AI workflows | Claude-assisted workflows, prompt engineering, LLM evaluation, workflow automation |
 
-## Education & certifications
+## Selected projects
+
+Explore the case studies and practical portfolio builds below. Each project README explains its business context, approach, tools and limitations.
+
+| Project | Focus | Project documentation |
+|---|---|---|
+| Claude-Assisted Goal-Based SIP Step-Up Calculator | Goal planning, SIP step-ups, inflation assumptions and projected shortfall analysis | [Open case study](projects/claude-assisted-goal-based-sip-calculator/README.md) |
+| Multilingual Social Media Sentiment Analysis | Hindi, English and Hinglish NLP, sentiment analysis and model evaluation | [Open case study](projects/multilingual-social-sentiment-analysis/README.md) |
+| AI-Assisted Investor Risk Profiler | Questionnaire validation, deterministic risk scoring and AI-assisted summaries | [Open case study](projects/ai-assisted-investor-risk-profiler/README.md) |
+| LLM Prompt Evaluation Framework | Accuracy, grounding, instruction adherence, consistency and safety evaluation | [Open case study](projects/llm-prompt-evaluation-framework/README.md) |
+| Claude-Assisted Asana Operations & Compliance Tracking | Operational reconciliation, task ownership, due dates and exception handling | [Open case study](projects/claude-asana-operations-automation/README.md) |
+| SIP & Mutual Fund Analytics | Python projections, synthetic datasets, MySQL analysis and unit tests | [Open case study](projects/sip-mutual-fund-analytics/README.md) |
+
+**Repository map**
+
+- [Professional portfolio website](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA.github.io) — responsive website, portrait and CV.
+- [Analytics & AI project repository](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA) — project case studies, synthetic data, SQL and Python examples.
+
+## Education
 
 - **MBA — Data Science & Business Intelligence** — Amity University, Noida (completed February 2026)
 - **Bachelor of Commerce (B.Com.)** — University of Rajasthan, Jaipur (completed July 2021)
 
-### Professional certifications
-
-- **Dubai Prompt Engineering Certification** — DUB.AI (2026)
-- **Business Analytics Specialization** — University of Pennsylvania (2023)
-- **Google Data Analytics Professional Certificate** — Coursera (2022)
-- **Data Analytics Professional Certificate** — Institute of Financial Studies, Jaipur (2020)
-
-## Featured projects
-
-A selection of practical case studies and portfolio builds. Project pages explain the problem, approach, tools, and implementation details.
-
-| Project | What it demonstrates |
-|---|---|
-| [Claude-Assisted Goal-Based SIP Step-Up Calculator](projects/claude-assisted-goal-based-sip-calculator/README.md) | Goal planning, SIP step-ups, inflation assumptions, projected shortfall analysis, and client-ready reporting |
-| [Multilingual Social Media Sentiment Analysis](projects/multilingual-social-sentiment-analysis/README.md) | Hindi, English, and Hinglish NLP; sentiment analysis; slang and emoji handling; model evaluation |
-| [AI-Assisted Investor Risk Profiler](projects/ai-assisted-investor-risk-profiler/README.md) | Questionnaire validation, transparent risk scoring, AI-generated summaries, and HTML reporting |
-| [LLM Prompt Evaluation Framework](projects/llm-prompt-evaluation-framework/README.md) | Structured evaluation of accuracy, grounding, instruction adherence, consistency, and safety |
-| [Claude-Assisted Asana Operations & Compliance Tracking](projects/claude-asana-operations-automation/README.md) | Operational reconciliation, task tracking, ownership, due dates, status checks, and exception handling |
-| [SIP & Mutual Fund Analytics](projects/sip-mutual-fund-analytics/README.md) | Python projections, synthetic datasets, MySQL analysis, and unit-tested calculations |
-
-<div align="center">
-
-[![Explore all projects](https://img.shields.io/badge/Explore-All%20Projects-6D5DFB?style=for-the-badge)](https://github.com/AkshatAgarwalDA?tab=repositories)
-[![View portfolio](https://img.shields.io/badge/View-Portfolio-0F9D8A?style=for-the-badge)](https://akshatagarwalda.github.io/)
-
-</div>
-
 ## How I approach analytics
 
-1. **Understand the business question** — clarify the decision, stakeholder needs, and success measures.
-2. **Prepare reliable data** — query, clean, validate, and document relevant datasets.
-3. **Analyze and communicate** — identify patterns, exceptions, drivers, and actionable insights.
+1. **Understand the business question** — clarify the decision, stakeholder needs and success measures.
+2. **Prepare reliable data** — query, clean, validate and document relevant datasets.
+3. **Analyze and communicate** — identify patterns, exceptions, drivers and actionable insights.
 4. **Improve the workflow** — automate repeatable reporting and introduce AI assistance where it adds value, with appropriate review.
 
 ## Currently exploring
@@ -88,7 +80,7 @@ A selection of practical case studies and portfolio builds. Project pages explai
 
 ## Let's connect
 
-I'm interested in conversations around data analytics, business intelligence, financial analytics, AI-enabled operations, and relevant opportunities in Dubai and beyond.
+I'm interested in conversations around data analytics, business intelligence, financial analytics, AI-enabled operations and relevant opportunities in Dubai and beyond.
 
 - **Portfolio:** https://akshatagarwalda.github.io/
 - **LinkedIn:** https://linkedin.com/in/akshat-agarwal-59aba9227
