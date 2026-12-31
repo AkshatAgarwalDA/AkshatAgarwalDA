@@ -1,5 +1,7 @@
 # SIP & Mutual Fund Analytics | Step-up Planning Model
 
+[![SIP analytics tests](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/actions/workflows/sip-analytics-tests.yml/badge.svg)](https://github.com/AkshatAgarwalDA/AkshatAgarwalDA/actions/workflows/sip-analytics-tests.yml)
+
 A reproducible portfolio project that models illustrative Systematic Investment Plan (SIP) scenarios, estimates projected corpus, and solves for the starting monthly SIP required to reach a target under an assumed return and annual contribution step-up.
 
 > **Data and evidence disclosure:** All records in this repository are synthetic and generated for demonstration. No client, employer, or investor records are included. This is a portfolio recreation inspired by the CV's stated SIP and mutual-fund analytics work. The CV reports a 40% improvement in investment-tracking accuracy; this project does not validate or claim that historical result. This model is educational, not investment advice or a return forecast.
