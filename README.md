@@ -23,7 +23,8 @@
 I work across data analytics, business intelligence, financial services, and AI-assisted operations. I enjoy turning business questions into structured analysis, dependable reporting, and practical workflows that help teams make better decisions.
 
 - **Experience:** 7+ years across analytics, financial services, and business-facing roles
-- **Education:** MBA — Data Science & Business Intelligence
+- **Education:** MBA — Data Science & Business Intelligence; B.Com.
+- **Professional certifications:** Dubai Prompt Engineering (DUB.AI, 2026); Business Analytics Specialization (University of Pennsylvania, 2023); Google Data Analytics Professional Certificate (Coursera, 2022); Data Analytics Professional Certificate (Institute of Financial Studies, Jaipur, 2020)
 - **Core focus:** SQL and Python analytics, BI dashboards, reporting automation, financial and customer analytics
 - **Emerging focus:** LLM workflows, prompt evaluation, and responsible AI-assisted operations
 
@@ -37,6 +38,18 @@ I work across data analytics, business intelligence, financial services, and AI-
 | Analytics delivery | KPI design, dashboarding, data quality, ETL, reporting automation |
 | Business & finance | Financial analytics, customer analytics, forecasting, requirements analysis |
 | AI workflows | Claude-assisted workflows, prompt engineering, LLM evaluation, workflow automation |
+
+## Education & certifications
+
+- **MBA — Data Science & Business Intelligence** — Amity University, Noida (completed February 2026)
+- **Bachelor of Commerce (B.Com.)** — University of Rajasthan, Jaipur (completed July 2021)
+
+### Professional certifications
+
+- **Dubai Prompt Engineering Certification** — DUB.AI (2026)
+- **Business Analytics Specialization** — University of Pennsylvania (2023)
+- **Google Data Analytics Professional Certificate** — Coursera (2022)
+- **Data Analytics Professional Certificate** — Institute of Financial Studies, Jaipur (2020)
 
 ## Featured projects
 
