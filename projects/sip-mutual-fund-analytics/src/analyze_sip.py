@@ -27,9 +27,7 @@ def required_starting_sip(target: float, annual_return_pct: float,
     """Find the starting monthly SIP that reaches target using bisection."""
     if target < 0:
         raise ValueError("Target must be non-negative.")
-    if target == 0:
-        return 0.0
-    low, high = 0.0, max(target / max(years * 12, 1), 1.0)
+    if target == 0:\n        return 0.0\n    if years <= 0:\n        raise ValueError("Years must be positive when the target is greater than zero.")\n    low, high = 0.0, max(target / (years * 12), 1.0)
     while future_value_sip(high, annual_return_pct, years, annual_step_up_pct) < target:
         high *= 2
     for _ in range(80):
